@@ -2,7 +2,10 @@
 using ConsoleApp1.StateMachineTest;
 using OpenCvSharp;
 
-var exeDir = AppContext.BaseDirectory;
+ImageHelper.TrimImageTo(@"C:\Users\dawei\Desktop\华裔瀛飞\recipeByShot\recipeByShot\2d\image\golden\GoldenDie_0_0.bmp",
+    @"C:\Users\dawei\Desktop\华裔瀛飞\recipeByShot\recipeByShot\2d\image\golden\output", 0, 0, 1000, 1000);
+
+//var exeDir = AppContext.BaseDirectory;
 // 示例：程序同目录下的config文件夹，动态获取完整地址
 // var imageDir = Path.Combine(AppContext.BaseDirectory, "images");
 // var catImage = Path.Combine(imageDir, "cat.jpg");
@@ -28,7 +31,7 @@ var exeDir = AppContext.BaseDirectory;
 // var bytesImagePath = Path.Combine(imageDir, "cat2.png");
 // File.WriteAllBytes(bytesImagePath, bytes);
 
-
-var stateMachine = new InspectionStateMachine();
-stateMachine.InitializeStateMachine();
-stateMachine.StartAsync().GetAwaiter().GetResult();
+//
+// var stateMachine = new InspectionStateMachine();
+// stateMachine.InitializeStateMachine();
+// stateMachine.StartAsync().GetAwaiter().GetResult();
